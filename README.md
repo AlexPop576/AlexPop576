@@ -9,7 +9,7 @@
 </p>
 Computer Science student at TUCN. I like building cool stuff, from my own apps and tools to hardware and software projects. I'm curious how computers work at every level, from logic gates to language models, so I try to build my own versions of them.
  
----
+<hr>
  
 ### Projects
  
@@ -27,7 +27,7 @@ Computer Science student at TUCN. I like building cool stuff, from my own apps a
 <td width="50%" valign="top"><h3>BEE Voting <img src="https://img.shields.io/badge/Blockchain-2ec4b6?style=flat-square" alt="Blockchain" /></h3><p><a href="https://github.com/AlexPop576/BBE-CODE"><img src="https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub repo" /></a> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFD43B" alt="Python" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" /></p><p>A digital voting system my team built at DPIT Academy, hosted by Bosch Romania. It combines a voting booth built on a Raspberry Pi with sensors and a blockchain backend that keeps votes from being changed after they're cast.</p></td>
 </tr>
 </table>
----
+<hr>
  
 ### Experience
  
@@ -45,7 +45,7 @@ Computer Science student at TUCN. I like building cool stuff, from my own apps a
 <td valign="top"><b>Software Developer</b><br>IoT smart agriculture system with a Flutter app and a Python sensor backend.<br>🏆 GlobalLogic Special Prize</td>
 </tr>
 </table>
----
+<hr>
  
 ### Tech
  
@@ -55,7 +55,7 @@ Computer Science student at TUCN. I like building cool stuff, from my own apps a
 <p>
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" /> <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" /> <img src="https://img.shields.io/badge/SQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL" /> <img src="https://img.shields.io/badge/x86%20Assembly-6e40c9?style=flat-square" alt="x86 Assembly" /> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" /> <img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" /> <img src="https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white" alt="Arduino" /> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 </p>
----
+<hr>
  
 <p align="center">
 <a href="https://www.linkedin.com/in/alexandrupop576"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="mailto:ap542975@gmail.com"><img src="https://img.shields.io/badge/Email-00b4d8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
